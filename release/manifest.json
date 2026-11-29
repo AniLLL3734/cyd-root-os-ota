@@ -1,6 +1,6 @@
 {
-  "version": "5.0.2",
-  "sha256": "793f5fcec3e4f83f285720624f4edae3749623c7cbe0a385fb792dc6c4e9d864",
+  "version": "5.1.0",
+  "sha256": "7fad4cf1a7d19471254e6107c5beec3024c2a0e8ab4ac1e266728996e1cda0e3",
   "url": "https://raw.githubusercontent.com/AniLLL3734/cyd-root-os-ota/main/release/CYD_RootOS.ino.bin",
-  "notes": "CYD-RootOS v5.0.2 (LockScreen No-Flicker + GitHub OTA Fallback)"
+  "notes": "CYD-RootOS v5.1.0 (OTA No-Flicker + Offline OTA QR)"
 }
