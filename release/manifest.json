@@ -1,6 +1,6 @@
 {
   "version": "5.3.0",
-  "sha256": "23c686c41fd0e426241fbae9e48627199a8fe57de600c341c53ab4c246880a51",
+  "sha256": "4c182fe2c50519ea548f6af03630fdf4af86944aeaf8e0be89f6225c13c843d9",
   "url": "https://raw.githubusercontent.com/AniLLL3734/cyd-root-os-ota/main/release/CYD_RootOS.ino.bin",
-  "notes": "CYD-RootOS v5.3.0 (SD Batch Song Sync + 64 Track BT Music)"
+  "notes": "CYD-RootOS v5.3.0 (Wi-Fi PLL Fix + SD Batch Song Sync)"
 }
