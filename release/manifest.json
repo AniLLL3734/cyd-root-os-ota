@@ -1,6 +1,6 @@
 {
-  "version": "5.1.0",
-  "sha256": "7fad4cf1a7d19471254e6107c5beec3024c2a0e8ab4ac1e266728996e1cda0e3",
+  "version": "5.2.0",
+  "sha256": "924393a19a8db70751302edec94889529e34230f136200d574a7114c59d0cad0",
   "url": "https://raw.githubusercontent.com/AniLLL3734/cyd-root-os-ota/main/release/CYD_RootOS.ino.bin",
-  "notes": "CYD-RootOS v5.1.0 (OTA No-Flicker + Offline OTA QR)"
+  "notes": "CYD-RootOS v5.2.0 (BT Music USB + VDS 386 Songs)"
 }
